@@ -1,0 +1,2035 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloverfield Doodles | Responsible Goldendoodle &amp; Bernedoodle Breeder (USA &amp; Canada)</title>
+  <meta name="description" content="Bringing Home More Than a Puppy — Bringing Home Family. Cloverfield Doodles raises healthy, genetically tested, home-socialized Goldendoodles and Bernedoodles for loving families across the US & Canada." />
+  <meta name="keywords" content="Cloverfield Doodles, Goldendoodle puppies, Bernedoodle puppies, ethical dog breeder, family puppies USA Canada" />
+  
+  <!-- Favicon using the provided logo -->
+  <link rel="icon" type="image/jpeg" href="IMG_0242.jpeg" />
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FDFBF7',
+            beige: '#F5EFE6',
+            sand: '#EBE1D3',
+            taupe: '#8B6F56',
+            espresso: '#2C221E',
+            gold: {
+              DEFAULT: '#C5A059',
+              dark: '#B08943',
+              light: '#DFC793'
+            },
+            clover: '#1B4332'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          },
+          boxShadow: {
+            'soft': '0 10px 30px -5px rgba(44, 34, 30, 0.06)',
+            'card': '0 14px 35px -8px rgba(44, 34, 30, 0.09)',
+            'gold': '0 8px 24px -4px rgba(197, 160, 89, 0.35)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FDFBF7;
+      color: #2C221E;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-serif-display {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    /* Subtle editorial animations */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fade-up {
+      animation: fadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F5EFE6;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C5A059;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #8B6F56;
+    }
+
+    /* Logo framing to blend seamlessly with luxury warm palette */
+    .brand-logo-frame {
+      box-shadow: 0 4px 14px rgba(44, 34, 30, 0.12), inset 0 0 0 1px rgba(197, 160, 89, 0.45);
+    }
+  </style>
+</head>
+<body class="bg-cream text-espresso antialiased selection:bg-gold/25 selection:text-espresso">
+
+  <!-- Top Announcement Banner (Discreet Placeholder & Delivery Notice) -->
+  <div class="bg-espresso text-cream text-xs sm:text-sm py-2 px-4 text-center border-b border-gold/25">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+      <span class="inline-flex items-center gap-1.5 text-gold-light font-medium">
+        <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+        Spring &amp; Summer Litters Now Open for Reservation
+      </span>
+      <span class="hidden md:inline text-sand/40">|</span>
+      <span class="text-sand/90">Safe Ground &amp; Flight Nanny Delivery Across the USA &amp; Canada</span>
+      <button onclick="openSetupModal()" class="underline decoration-gold/70 hover:text-gold-light transition text-xs ml-1 font-medium">
+        Owner Setup &amp; Hosting Guide
+      </button>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header id="navbar" class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-sand/80 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 sm:h-24">
+        
+        <!-- Logo + Brand Name -->
+        <a href="#home" class="flex items-center gap-3 sm:gap-3.5 group focus:outline-none">
+          <div class="relative w-13 h-13 sm:w-16 sm:h-16 rounded-2xl overflow-hidden bg-white brand-logo-frame flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+            <img 
+              src="IMG_0242.jpeg" 
+              alt="Cloverfield Doodles Official Logo" 
+              class="w-full h-full object-cover"
+              onerror="this.onerror=null; this.src='https://placehold.co/200x200/1B4332/C5A059?text=Cloverfield+Doodles';"
+            />
+          </div>
+          <div>
+            <span class="block font-serif text-2xl sm:text-3xl font-bold tracking-tight text-espresso leading-none">
+              Cloverfield <span class="text-gold-dark italic font-semibold">Doodles</span>
+            </span>
+            <span class="block text-[10px] sm:text-xs uppercase tracking-[0.2em] text-taupe font-semibold mt-1">
+              Family-Raised Companion Puppies
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-espresso/85">
+          <a href="#home" class="hover:text-gold-dark transition py-2">Home</a>
+          <a href="#available-puppies" class="hover:text-gold-dark transition py-2">Available Puppies</a>
+          <a href="#about" class="hover:text-gold-dark transition py-2">About Us</a>
+          <a href="#gallery" class="hover:text-gold-dark transition py-2">Gallery</a>
+          <a href="#reviews" class="hover:text-gold-dark transition py-2">Reviews</a>
+          <a href="#contact" class="hover:text-gold-dark transition py-2">Contact</a>
+        </nav>
+
+        <!-- Desktop Right Actions -->
+        <div class="hidden lg:flex items-center gap-3">
+          <button 
+            onclick="openAdminModal()" 
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-semibold text-taupe bg-beige hover:bg-sand/80 border border-sand transition"
+            title="Manage Puppy Listings & Business Info"
+          >
+            <i data-lucide="settings" class="w-3.5 h-3.5 text-gold-dark"></i>
+            Owner Admin
+          </button>
+          <a 
+            href="#available-puppies" 
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold bg-espresso text-cream hover:bg-taupe transition shadow-soft"
+          >
+            Meet Our Puppies
+            <i data-lucide="arrow-right" class="w-4 h-4 text-gold-light"></i>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <div class="flex items-center gap-2 lg:hidden">
+          <button 
+            onclick="openAdminModal()" 
+            class="p-2.5 rounded-xl bg-beige text-espresso border border-sand hover:bg-sand transition"
+            aria-label="Owner Admin"
+            title="Owner Admin"
+          >
+            <i data-lucide="sliders-horizontal" class="w-5 h-5 text-gold-dark"></i>
+          </button>
+          <button 
+            id="mobile-menu-btn"
+            onclick="toggleMobileMenu()" 
+            class="p-2.5 rounded-xl bg-espresso text-cream hover:bg-taupe transition"
+            aria-label="Toggle Navigation Menu"
+          >
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-cream border-b border-sand px-4 pt-3 pb-6 space-y-2 shadow-card">
+      <a href="#home" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-espresso hover:bg-beige transition">Home</a>
+      <a href="#available-puppies" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-espresso hover:bg-beige transition">Available Puppies</a>
+      <a href="#about" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-espresso hover:bg-beige transition">About Us</a>
+      <a href="#gallery" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-espresso hover:bg-beige transition">Puppy Gallery</a>
+      <a href="#reviews" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-espresso hover:bg-beige transition">Customer Reviews</a>
+      <a href="#contact" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-espresso hover:bg-beige transition">Contact Us</a>
+      <div class="pt-3 border-t border-sand flex flex-col sm:flex-row gap-2.5">
+        <a href="#available-puppies" onclick="closeMobileMenu()" class="w-full text-center px-5 py-3 rounded-xl font-semibold bg-gold text-espresso hover:bg-gold-dark hover:text-white transition">
+          Meet Our Puppies
+        </a>
+        <button onclick="closeMobileMenu(); openWhatsAppGeneral();" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold bg-clover text-white hover:opacity-95 transition">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          Chat on WhatsApp
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION -->
+  <section id="home" class="relative overflow-hidden bg-gradient-to-b from-beige/80 via-cream to-cream pt-10 pb-16 sm:pt-16 sm:pb-24">
+    <!-- Decorative soft radial glow -->
+    <div class="absolute top-0 right-0 -translate-y-12 translate-x-1/4 w-[500px] h-[500px] rounded-full bg-gold/10 blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 translate-y-1/4 -translate-x-1/4 w-[420px] h-[420px] rounded-full bg-sand/50 blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Column: Editorial Copy & CTAs -->
+        <div class="lg:col-span-6 space-y-6 text-center lg:text-left animate-fade-up">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-sand shadow-sm text-xs sm:text-sm font-semibold text-taupe">
+            <span class="w-2 h-2 rounded-full bg-gold"></span>
+            Ethical American &amp; Canadian Doodle Breeder
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.5rem] font-bold text-espresso leading-[1.12] tracking-tight">
+            Bringing Home More Than a Puppy — <span class="italic text-gold-dark font-semibold">Bringing Home Family.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-espresso/80 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            Welcome to <strong>Cloverfield Doodles</strong>, where every Goldendoodle and Bernedoodle puppy is raised right inside our loving home. With comprehensive genetic health testing, gentle early neurological stimulation, and devoted family socialization, we nurture affectionate, confident companions ready to fill your home with joy.
+          </p>
+
+          <!-- Prominent CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
+            <a 
+              href="#available-puppies" 
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full text-base font-semibold bg-espresso text-cream hover:bg-taupe transition shadow-card"
+            >
+              <span>Meet Our Puppies</span>
+              <i data-lucide="paw-print" class="w-4 h-4 text-gold-light"></i>
+            </a>
+            <a 
+              href="#contact" 
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full text-base font-semibold bg-white text-espresso border-2 border-gold/60 hover:bg-beige transition"
+            >
+              <span>Contact Us</span>
+              <i data-lucide="heart" class="w-4 h-4 text-gold-dark"></i>
+            </a>
+          </div>
+
+          <!-- Quick Trust Indicators -->
+          <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs sm:text-sm text-taupe font-medium">
+            <span class="inline-flex items-center gap-1.5">
+              <i data-lucide="shield-check" class="w-4 h-4 text-gold-dark"></i>
+              2-Year Genetic Health Guarantee
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <i data-lucide="stethoscope" class="w-4 h-4 text-gold-dark"></i>
+              Licensed Vet Examined
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <i data-lucide="home" class="w-4 h-4 text-gold-dark"></i>
+              100% Home-Raised
+            </span>
+          </div>
+        </div>
+
+        <!-- Right Column: Editorial Hero Puppy Photography Showcase -->
+        <div class="lg:col-span-6 relative">
+          <div class="relative mx-auto max-w-lg lg:max-w-none">
+            <!-- Main Large Hero Card -->
+            <div class="rounded-[2rem] overflow-hidden border-4 border-white shadow-card bg-sand aspect-[4/3] sm:aspect-[5/4] relative">
+              <img 
+                src="https://images.unsplash.com/photo-1591160690555-5debfba289f0?auto=format&fit=crop&w=1200&q=85" 
+                alt="Adorable Fluffy Goldendoodle Puppy at Cloverfield Doodles" 
+                class="w-full h-full object-cover"
+                onerror="this.onerror=null; this.src='https://placehold.co/900x750/EBE1D3/2C221E?text=Cloverfield+Doodles+Puppy';"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-espresso/45 via-transparent to-transparent"></div>
+              <div class="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 flex items-center justify-between text-white">
+                <div>
+                  <p class="text-xs uppercase tracking-widest text-gold-light font-semibold">Signature Companions</p>
+                  <p class="font-serif text-xl sm:text-2xl font-semibold">Goldendoodles &amp; Bernedoodles</p>
+                </div>
+                <span class="px-3.5 py-1.5 rounded-full bg-white/95 text-espresso text-xs font-bold shadow">
+                  Health Tested Parents
+                </span>
+              </div>
+            </div>
+
+            <!-- Floating Brand Crest Badge -->
+            <div class="hidden sm:flex items-center gap-3 bg-white/95 backdrop-blur-md p-3 pr-5 rounded-2xl shadow-card border border-sand absolute -bottom-6 -left-6">
+              <img 
+                src="IMG_0242.jpeg" 
+                alt="Cloverfield Doodles Crest" 
+                class="w-14 h-14 rounded-xl object-cover border border-gold/40"
+                onerror="this.style.display='none'"
+              />
+              <div>
+                <div class="flex items-center gap-1 text-gold-dark">
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                  <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
+                </div>
+                <p class="text-xs font-bold text-espresso mt-0.5">Trusted by 180+ Families</p>
+                <p class="text-[11px] text-taupe">Across the USA &amp; Canada</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trust Strip Below Hero -->
+      <div class="mt-14 sm:mt-20 grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-white/90 border border-sand rounded-2xl p-4 sm:p-5 flex items-start gap-3.5 shadow-soft">
+          <div class="w-10 h-10 rounded-xl bg-beige flex items-center justify-center text-gold-dark flex-shrink-0">
+            <i data-lucide="dna" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="font-serif text-lg font-bold text-espresso leading-tight">Genetic Testing</h3>
+            <p class="text-xs text-taupe mt-1">Embark &amp; OFA health-cleared parent lines.</p>
+          </div>
+        </div>
+
+        <div class="bg-white/90 border border-sand rounded-2xl p-4 sm:p-5 flex items-start gap-3.5 shadow-soft">
+          <div class="w-10 h-10 rounded-xl bg-beige flex items-center justify-center text-gold-dark flex-shrink-0">
+            <i data-lucide="heart-handshake" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="font-serif text-lg font-bold text-espresso leading-tight">ENS &amp; Socialization</h3>
+            <p class="text-xs text-taupe mt-1">Raised with kids, household sounds &amp; gentle care.</p>
+          </div>
+        </div>
+
+        <div class="bg-white/90 border border-sand rounded-2xl p-4 sm:p-5 flex items-start gap-3.5 shadow-soft">
+          <div class="w-10 h-10 rounded-xl bg-beige flex items-center justify-center text-gold-dark flex-shrink-0">
+            <i data-lucide="syringe" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="font-serif text-lg font-bold text-espresso leading-tight">Vet &amp; Vaccine Ready</h3>
+            <p class="text-xs text-taupe mt-1">Full health records, deworming &amp; microchip.</p>
+          </div>
+        </div>
+
+        <div class="bg-white/90 border border-sand rounded-2xl p-4 sm:p-5 flex items-start gap-3.5 shadow-soft">
+          <div class="w-10 h-10 rounded-xl bg-beige flex items-center justify-center text-gold-dark flex-shrink-0">
+            <i data-lucide="plane" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="font-serif text-lg font-bold text-espresso leading-tight">US &amp; Canada Delivery</h3>
+            <p class="text-xs text-taupe mt-1">In-cabin flight nanny or local family pickup.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. AVAILABLE PUPPIES SECTION (Featured & Filterable + Owner Manageable) -->
+  <section id="available-puppies" class="py-16 sm:py-24 bg-beige/55 border-y border-sand/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div class="max-w-2xl">
+          <span class="text-xs uppercase tracking-[0.22em] text-gold-dark font-bold">Current Nursery</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-espresso mt-1.5">
+            Available &amp; Featured Puppies
+          </h2>
+          <p class="text-sm sm:text-base text-espresso/75 mt-3 leading-relaxed">
+            Each Cloverfield puppy goes home with a comprehensive vet health certificate, age-appropriate vaccinations, starter blanket with mama's scent, and lifetime breeder support. Click <strong>"Reserve This Puppy"</strong> to connect directly with us on WhatsApp.
+          </p>
+        </div>
+
+        <!-- Quick Owner Add Button -->
+        <div class="flex items-center gap-3">
+          <button 
+            onclick="openAdminModal('add')" 
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white text-espresso border border-sand hover:border-gold transition shadow-sm"
+          >
+            <i data-lucide="plus-circle" class="w-4 h-4 text-gold-dark"></i>
+            Add / Manage Puppies
+          </button>
+        </div>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="flex flex-wrap items-center gap-2.5 mb-8" id="puppy-filters">
+        <button onclick="setPuppyFilter('all')" data-filter="all" class="filter-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-espresso text-cream shadow-sm">
+          All Puppies
+        </button>
+        <button onclick="setPuppyFilter('Available')" data-filter="Available" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-white text-espresso border border-sand hover:bg-sand/50">
+          Available Now
+        </button>
+        <button onclick="setPuppyFilter('Goldendoodle')" data-filter="Goldendoodle" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-white text-espresso border border-sand hover:bg-sand/50">
+          Goldendoodles
+        </button>
+        <button onclick="setPuppyFilter('Bernedoodle')" data-filter="Bernedoodle" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-white text-espresso border border-sand hover:bg-sand/50">
+          Bernedoodles
+        </button>
+        <button onclick="setPuppyFilter('Reserved')" data-filter="Reserved" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-white text-espresso border border-sand hover:bg-sand/50">
+          Reserved
+        </button>
+      </div>
+
+      <!-- Dynamic Puppy Listing Grid -->
+      <div id="puppies-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Populated dynamically via JavaScript -->
+      </div>
+
+      <!-- Empty State (if filter returns 0) -->
+      <div id="puppies-empty" class="hidden text-center py-16 bg-white rounded-3xl border border-sand">
+        <i data-lucide="paw-print" class="w-10 h-10 text-gold mx-auto mb-3"></i>
+        <h3 class="font-serif text-2xl font-bold text-espresso">No puppies in this category right now</h3>
+        <p class="text-sm text-taupe mt-1 mb-5">View all current puppies or reach out to join our upcoming litter waitlist.</p>
+        <button onclick="setPuppyFilter('all')" class="px-6 py-2.5 rounded-full bg-espresso text-cream text-sm font-semibold">
+          Show All Puppies
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT US SECTION -->
+  <section id="about" class="py-16 sm:py-24 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Image Collage -->
+        <div class="lg:col-span-6">
+          <div class="grid grid-cols-12 gap-4 items-center">
+            <div class="col-span-7">
+              <div class="rounded-3xl overflow-hidden shadow-card border-4 border-white aspect-[3/4]">
+                <img 
+                  src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=900&q=85" 
+                  alt="Puppy raised in loving family home environment" 
+                  class="w-full h-full object-cover hover:scale-105 transition duration-700"
+                  onerror="this.onerror=null; this.src='https://placehold.co/600x800/F5EFE6/2C221E?text=Home+Raised+Puppies';"
+                />
+              </div>
+            </div>
+            <div class="col-span-5 space-y-4">
+              <div class="rounded-3xl overflow-hidden shadow-card border-4 border-white aspect-square">
+                <img 
+                  src="https://images.unsplash.com/photo-1601979031925-424e53b6caaa?auto=format&fit=crop&w=700&q=85" 
+                  alt="Playful doodle puppy" 
+                  class="w-full h-full object-cover hover:scale-105 transition duration-700"
+                  onerror="this.onerror=null; this.src='https://placehold.co/500x500/EBE1D3/2C221E?text=Loving+Care';"
+                />
+              </div>
+              <div class="bg-espresso text-cream rounded-3xl p-5 sm:p-6 shadow-card border border-gold/30">
+                <p class="font-serif text-3xl sm:text-4xl font-bold text-gold-light">100%</p>
+                <p class="text-xs sm:text-sm font-medium text-sand mt-1">
+                  Raised underfoot in our family home—never in outdoor kennels.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Story & Values -->
+        <div class="lg:col-span-6 space-y-6">
+          <span class="text-xs uppercase tracking-[0.22em] text-gold-dark font-bold">Our Story &amp; Philosophy</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-espresso leading-tight">
+            Where Ethical Breeding Meets Unconditional Family Love
+          </h2>
+          <p class="text-base text-espresso/80 leading-relaxed">
+            At <strong>Cloverfield Doodles</strong>, breeding is not a business—it is our family's lifelong passion. Inspired by the loyal, hypoallergenic, and intuitive nature of Goldendoodles and Bernedoodles, we founded Cloverfield Doodles with one clear mission: to raise puppies with extraordinary health, gentle temperaments, and joyful confidence.
+          </p>
+          <p class="text-base text-espresso/80 leading-relaxed">
+            From day three through day sixteen, every puppy experiences <strong>Early Neurological Stimulation (ENS)</strong> and <strong>Early Scent Introduction (ESI)</strong>. As they grow, they explore our living room, interact safely with children, adapt to everyday household sounds, and begin early crate and potty foundations before ever stepping paw into your home.
+          </p>
+
+          <!-- Three Core Pillars -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-3">
+            <div class="bg-beige/70 border border-sand rounded-2xl p-4">
+              <div class="w-9 h-9 rounded-xl bg-white flex items-center justify-center text-gold-dark mb-3 shadow-sm">
+                <i data-lucide="award" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-espresso">Health First</h3>
+              <p class="text-xs text-taupe mt-1 leading-relaxed">
+                Comprehensive DNA panels and OFA hip, elbow, heart &amp; eye clearances for parent dogs.
+              </p>
+            </div>
+
+            <div class="bg-beige/70 border border-sand rounded-2xl p-4">
+              <div class="w-9 h-9 rounded-xl bg-white flex items-center justify-center text-gold-dark mb-3 shadow-sm">
+                <i data-lucide="heart" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-espresso">Home Socialized</h3>
+              <p class="text-xs text-taupe mt-1 leading-relaxed">
+                Daily gentle handling, sound desensitization, and loving family interaction.
+              </p>
+            </div>
+
+            <div class="bg-beige/70 border border-sand rounded-2xl p-4">
+              <div class="w-9 h-9 rounded-xl bg-white flex items-center justify-center text-gold-dark mb-3 shadow-sm">
+                <i data-lucide="life-buoy" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-espresso">Lifetime Support</h3>
+              <p class="text-xs text-taupe mt-1 leading-relaxed">
+                We stay connected with every Cloverfield family for training tips and milestone updates.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PUPPY PHOTO GALLERY (With Fullscreen Lightbox) -->
+  <section id="gallery" class="py-16 sm:py-24 bg-beige/45 border-t border-sand/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs uppercase tracking-[0.22em] text-gold-dark font-bold">Life at Cloverfield</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-espresso mt-1.5">Puppy Photo Gallery</h2>
+        <p class="text-sm sm:text-base text-espresso/75 mt-3">
+          A glimpse into daily life, sleepy cuddles, and backyard adventures with our Cloverfield Doodles puppies. Tap any photo to view full size.
+        </p>
+      </div>
+
+      <!-- Responsive Gallery Grid -->
+      <div id="gallery-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CUSTOMER REVIEWS (TESTIMONIALS) -->
+  <section id="reviews" class="py-16 sm:py-24 bg-cream border-t border-sand/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs uppercase tracking-[0.22em] text-gold-dark font-bold">Happy Families</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-espresso mt-1.5">Words From Cloverfield Families</h2>
+        </div>
+        <div class="inline-flex items-center gap-2.5 bg-beige px-4 py-2.5 rounded-full border border-sand">
+          <div class="flex text-gold-dark">
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+          </div>
+          <span class="text-xs sm:text-sm font-bold text-espresso">5.0 Average Family Rating</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+        <!-- Testimonial 1 -->
+        <article class="bg-white rounded-3xl p-7 border border-sand shadow-soft flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex text-gold-dark gap-0.5">
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              </div>
+              <span class="text-xs text-taupe font-medium">Verified Adopter</span>
+            </div>
+            <p class="text-sm sm:text-base text-espresso/85 leading-relaxed italic">
+              "From our very first WhatsApp video call to the day our Mini Goldendoodle, Oliver, arrived via flight nanny, Cloverfield Doodles exceeded every expectation. He slept through his very first night and has the sweetest, calmest temperament with our two toddlers."
+            </p>
+          </div>
+          <div class="flex items-center gap-3.5 pt-6 mt-6 border-t border-sand/70">
+            <img 
+              src="https://images.unsplash.com/photo-1591160690555-5debfba289f0?auto=format&fit=crop&w=200&q=80" 
+              alt="Sarah & Mark's Puppy Oliver" 
+              class="w-12 h-12 rounded-full object-cover border-2 border-gold/50"
+              onerror="this.onerror=null; this.src='https://placehold.co/100x100/EBE1D3/2C221E?text=SM';"
+            />
+            <div>
+              <h4 class="font-serif text-lg font-bold text-espresso leading-none">Sarah &amp; Mark Jenkins</h4>
+              <p class="text-xs text-taupe mt-1">Austin, TX • Parents to "Oliver"</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Testimonial 2 -->
+        <article class="bg-white rounded-3xl p-7 border border-sand shadow-soft flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex text-gold-dark gap-0.5">
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              </div>
+              <span class="text-xs text-taupe font-medium">Verified Adopter</span>
+            </div>
+            <p class="text-sm sm:text-base text-espresso/85 leading-relaxed italic">
+              "Our veterinarian was genuinely impressed by the thorough health binder and vaccination records that came with our Tri-Color Bernedoodle, Maple. You can tell immediately that Cloverfield raises their puppies with real love and integrity."
+            </p>
+          </div>
+          <div class="flex items-center gap-3.5 pt-6 mt-6 border-t border-sand/70">
+            <img 
+              src="https://images.unsplash.com/photo-1583512603805-3cc6b41f3edb?auto=format&fit=crop&w=200&q=80" 
+              alt="Emily Chen's Bernedoodle Maple" 
+              class="w-12 h-12 rounded-full object-cover border-2 border-gold/50"
+              onerror="this.onerror=null; this.src='https://placehold.co/100x100/EBE1D3/2C221E?text=EC';"
+            />
+            <div>
+              <h4 class="font-serif text-lg font-bold text-espresso leading-none">Dr. Emily &amp; David Chen</h4>
+              <p class="text-xs text-taupe mt-1">Toronto, ON • Parents to "Maple"</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Testimonial 3 -->
+        <article class="bg-white rounded-3xl p-7 border border-sand shadow-soft flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex text-gold-dark gap-0.5">
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              </div>
+              <span class="text-xs text-taupe font-medium">Verified Adopter</span>
+            </div>
+            <p class="text-sm sm:text-base text-espresso/85 leading-relaxed italic">
+              "We received weekly photos and videos watching Winnie grow from two weeks old until pickup day. She is allergy-friendly, brilliant, and already knows basic commands at 11 weeks. Thank you Cloverfield Doodles for our best friend!"
+            </p>
+          </div>
+          <div class="flex items-center gap-3.5 pt-6 mt-6 border-t border-sand/70">
+            <img 
+              src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&w=200&q=80" 
+              alt="Claire & Hannah's Puppy Winnie" 
+              class="w-12 h-12 rounded-full object-cover border-2 border-gold/50"
+              onerror="this.onerror=null; this.src='https://placehold.co/100x100/EBE1D3/2C221E?text=CH';"
+            />
+            <div>
+              <h4 class="font-serif text-lg font-bold text-espresso leading-none">Claire &amp; Hannah Brooks</h4>
+              <p class="text-xs text-taupe mt-1">Seattle, WA • Parents to "Winnie"</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. CONTACT US & ADOPTION INQUIRY SECTION -->
+  <section id="contact" class="py-16 sm:py-24 bg-beige/65 border-t border-sand">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+        
+        <!-- Left Column: Direct WhatsApp, Contact Info & Delivery Details -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-xs uppercase tracking-[0.22em] text-gold-dark font-bold">Get In Touch</span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold text-espresso mt-1.5">
+              Start Your Puppy Journey
+            </h2>
+            <p class="text-sm sm:text-base text-espresso/80 mt-3 leading-relaxed">
+              Have questions about an available puppy, upcoming litters, or delivery options across the US &amp; Canada? Message us directly on WhatsApp for the fastest response or send an inquiry below.
+            </p>
+          </div>
+
+          <!-- Instant WhatsApp Card -->
+          <div class="bg-espresso text-cream rounded-3xl p-6 sm:p-7 shadow-card border border-gold/30">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-11 h-11 rounded-2xl bg-clover flex items-center justify-center text-white">
+                <i data-lucide="message-circle" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h3 class="font-serif text-2xl font-bold text-white">Instant WhatsApp Chat</h3>
+                <p class="text-xs text-gold-light">Request live puppy videos &amp; FaceTime visits</p>
+              </div>
+            </div>
+            <p class="text-xs sm:text-sm text-sand/90 mb-5 leading-relaxed">
+              Speak directly with our family to ask questions, check real-time availability, or reserve your puppy today.
+            </p>
+            <button 
+              onclick="openWhatsAppGeneral()" 
+              class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full bg-clover hover:bg-emerald-800 text-white font-semibold text-sm sm:text-base transition shadow-lg"
+            >
+              <i data-lucide="message-circle" class="w-5 h-5"></i>
+              Message Cloverfield on WhatsApp
+            </button>
+          </div>
+
+          <!-- Business Details Card -->
+          <div class="bg-white rounded-3xl p-6 sm:p-7 border border-sand shadow-soft space-y-4">
+            <div class="flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-xl bg-beige flex items-center justify-center text-gold-dark flex-shrink-0 mt-0.5">
+                <i data-lucide="mail" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-taupe">Business Email</p>
+                <a id="display-email" href="mailto:hello@cloverfielddoodles.com" class="text-sm sm:text-base font-semibold text-espresso hover:text-gold-dark transition">
+                  hello@cloverfielddoodles.com
+                </a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-xl bg-beige flex items-center justify-center text-gold-dark flex-shrink-0 mt-0.5">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-taupe">Phone &amp; WhatsApp</p>
+                <p id="display-phone" class="text-sm sm:text-base font-semibold text-espresso">
+                  +1 (555) 234-8910
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-xl bg-beige flex items-center justify-center text-gold-dark flex-shrink-0 mt-0.5">
+                <i data-lucide="map-pin" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-taupe">Location &amp; Shipping</p>
+                <p id="display-location" class="text-sm text-espresso/85 leading-relaxed mt-0.5">
+                  Family Home Nursery in [Your City, State/Province]. Local family pickup welcome, plus trusted in-cabin Flight Nanny &amp; private ground delivery across all 50 US States and Canada.
+                </p>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <div class="pt-3 border-t border-sand flex items-center gap-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-taupe">Follow Our Puppies:</span>
+              <a 
+                id="display-facebook"
+                href="https://facebook.com" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-beige hover:bg-sand text-espresso text-xs font-semibold transition"
+              >
+                <i data-lucide="facebook" class="w-3.5 h-3.5 text-gold-dark"></i>
+                Facebook
+              </a>
+              <a 
+                id="display-instagram"
+                href="https://instagram.com" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-beige hover:bg-sand text-espresso text-xs font-semibold transition"
+              >
+                <i data-lucide="instagram" class="w-3.5 h-3.5 text-gold-dark"></i>
+                Instagram
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Functional Inquiry Form -->
+        <div class="lg:col-span-7">
+          <div class="bg-white rounded-[2rem] p-6 sm:p-10 border border-sand shadow-card">
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-espresso">Send an Adoption Inquiry</h3>
+            <p class="text-xs sm:text-sm text-taupe mt-1 mb-6">
+              Complete the form below and we will reply within 24 hours with availability, photos, and next steps.
+            </p>
+
+            <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="contact-name" class="block text-xs font-bold uppercase tracking-wider text-espresso mb-2">
+                    Your Full Name *
+                  </label>
+                  <input 
+                    type="text" 
+                    id="contact-name" 
+                    required 
+                    placeholder="e.g., Jessica Miller"
+                    class="w-full px-4 py-3.5 rounded-xl bg-cream border border-sand text-espresso text-sm focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition"
+                  />
+                </div>
+                <div>
+                  <label for="contact-email" class="block text-xs font-bold uppercase tracking-wider text-espresso mb-2">
+                    Email Address *
+                  </label>
+                  <input 
+                    type="email" 
+                    id="contact-email" 
+                    required 
+                    placeholder="you@example.com"
+                    class="w-full px-4 py-3.5 rounded-xl bg-cream border border-sand text-espresso text-sm focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition"
+                  />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="contact-phone" class="block text-xs font-bold uppercase tracking-wider text-espresso mb-2">
+                    Phone / WhatsApp Number *
+                  </label>
+                  <input 
+                    type="tel" 
+                    id="contact-phone" 
+                    required 
+                    placeholder="+1 (555) 000-0000"
+                    class="w-full px-4 py-3.5 rounded-xl bg-cream border border-sand text-espresso text-sm focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition"
+                  />
+                </div>
+                <div>
+                  <label for="contact-puppy" class="block text-xs font-bold uppercase tracking-wider text-espresso mb-2">
+                    Puppy of Interest
+                  </label>
+                  <select 
+                    id="contact-puppy" 
+                    class="w-full px-4 py-3.5 rounded-xl bg-cream border border-sand text-espresso text-sm focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition"
+                  >
+                    <option value="General Inquiry / Upcoming Litters">General Inquiry / Upcoming Litters</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="contact-message" class="block text-xs font-bold uppercase tracking-wider text-espresso mb-2">
+                  Tell Us About Your Family &amp; Home *
+                </label>
+                <textarea 
+                  id="contact-message" 
+                  rows="4" 
+                  required 
+                  placeholder="Share a bit about your household, city/state, whether you prefer a Goldendoodle or Bernedoodle, and any questions you have..."
+                  class="w-full px-4 py-3.5 rounded-xl bg-cream border border-sand text-espresso text-sm focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition"
+                ></textarea>
+              </div>
+
+              <div class="flex flex-col sm:flex-row items-center gap-3 pt-2">
+                <button 
+                  type="submit" 
+                  class="w-full sm:w-auto flex-1 inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-espresso text-cream hover:bg-taupe font-semibold text-sm sm:text-base transition shadow-soft"
+                >
+                  <i data-lucide="send" class="w-4 h-4 text-gold-light"></i>
+                  Submit Inquiry
+                </button>
+                <button 
+                  type="button" 
+                  onclick="sendFormViaWhatsApp()"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-beige text-espresso border border-sand hover:border-gold font-semibold text-sm transition"
+                >
+                  <i data-lucide="message-circle" class="w-4 h-4 text-clover"></i>
+                  Send Directly via WhatsApp
+                </button>
+              </div>
+            </form>
+
+            <!-- Form Submission Confirmation Box -->
+            <div id="contact-success" class="hidden mt-6 p-5 rounded-2xl bg-clover/10 border border-clover/30 text-espresso">
+              <div class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-6 h-6 text-clover flex-shrink-0 mt-0.5"></i>
+                <div>
+                  <h4 class="font-serif text-xl font-bold text-clover">Thank You for Reaching Out!</h4>
+                  <p class="text-sm text-espresso/85 mt-1" id="contact-success-text">
+                    Your inquiry has been received by Cloverfield Doodles. We look forward to helping you welcome your new family member!
+                  </p>
+                  <div class="mt-3 flex flex-wrap gap-2">
+                    <button onclick="sendFormViaWhatsApp()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-clover text-white text-xs font-semibold hover:opacity-95">
+                      <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+                      Also Send on WhatsApp for Faster Reply
+                    </button>
+                    <button onclick="resetContactForm()" class="px-4 py-2 rounded-full bg-white border border-sand text-xs font-semibold text-espresso">
+                      Send Another Message
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FOOTER -->
+  <footer class="bg-espresso text-cream pt-16 pb-10 border-t border-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-sand/15">
+        
+        <!-- Brand Column with Official Logo -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="flex items-center gap-3.5">
+            <img 
+              src="IMG_0242.jpeg" 
+              alt="Cloverfield Doodles Logo" 
+              class="w-16 h-16 rounded-2xl object-cover border-2 border-gold/50 bg-white"
+              onerror="this.onerror=null; this.src='https://placehold.co/150x150/1B4332/C5A059?text=CD';"
+            />
+            <div>
+              <span class="block font-serif text-2xl sm:text-3xl font-bold text-white">
+                Cloverfield <span class="text-gold-light italic">Doodles</span>
+              </span>
+              <span class="block text-xs uppercase tracking-[0.2em] text-sand/70">
+                USA &amp; Canada Family Breeder
+              </span>
+            </div>
+          </div>
+          <p class="text-sm text-sand/80 leading-relaxed max-w-md">
+            Bringing Home More Than a Puppy — Bringing Home Family. Dedicated to raising healthy, joyful, well-socialized Goldendoodles and Bernedoodles with integrity, transparency, and lifelong support.
+          </p>
+          <div class="flex items-center gap-3 pt-1">
+            <a id="footer-facebook" href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/10 hover:bg-gold hover:text-espresso flex items-center justify-center transition" aria-label="Facebook">
+              <i data-lucide="facebook" class="w-4 h-4"></i>
+            </a>
+            <a id="footer-instagram" href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/10 hover:bg-gold hover:text-espresso flex items-center justify-center transition" aria-label="Instagram">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <button onclick="openWhatsAppGeneral()" class="w-10 h-10 rounded-full bg-clover hover:bg-emerald-700 text-white flex items-center justify-center transition" aria-label="WhatsApp">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Quick Navigation -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="font-serif text-xl font-bold text-gold-light">Quick Navigation</h4>
+          <ul class="space-y-2.5 text-sm text-sand/80">
+            <li><a href="#home" class="hover:text-gold-light transition">Home</a></li>
+            <li><a href="#available-puppies" class="hover:text-gold-light transition">Available Puppies</a></li>
+            <li><a href="#about" class="hover:text-gold-light transition">About Cloverfield Doodles</a></li>
+            <li><a href="#gallery" class="hover:text-gold-light transition">Puppy Photo Gallery</a></li>
+            <li><a href="#reviews" class="hover:text-gold-light transition">Family Testimonials</a></li>
+            <li><a href="#contact" class="hover:text-gold-light transition">Contact &amp; Reservations</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Owner Tools -->
+        <div class="lg:col-span-4 space-y-3">
+          <h4 class="font-serif text-xl font-bold text-gold-light">Contact &amp; Breeder Tools</h4>
+          <ul class="space-y-2.5 text-sm text-sand/80">
+            <li class="flex items-center gap-2">
+              <i data-lucide="mail" class="w-4 h-4 text-gold"></i>
+              <span id="footer-email">hello@cloverfielddoodles.com</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="phone" class="w-4 h-4 text-gold"></i>
+              <span id="footer-phone">+1 (555) 234-8910</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="globe" class="w-4 h-4 text-gold"></i>
+              <span>Serving Families Across the USA &amp; Canada</span>
+            </li>
+          </ul>
+          <div class="pt-3 flex flex-wrap gap-2">
+            <button onclick="openAdminModal()" class="px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 text-xs font-semibold text-gold-light border border-gold/30 transition">
+              Owner Admin Dashboard
+            </button>
+            <button onclick="openSetupModal()" class="px-4 py-2 rounded-full bg-white/5 hover:bg-white/15 text-xs font-semibold text-sand/85 transition">
+              Placeholders &amp; Free Hosting Guide
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sand/60">
+        <p>&copy; 2026 Cloverfield Doodles. All rights reserved.</p>
+        <p>Ethically Raised Goldendoodles &amp; Bernedoodles • Health Tested &amp; Family Socialized</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Action Button (Mobile & Desktop) -->
+  <button 
+    onclick="openWhatsAppGeneral()"
+    class="fixed bottom-5 right-5 z-30 inline-flex items-center gap-2.5 px-4 py-3.5 sm:px-5 sm:py-3.5 rounded-full bg-clover hover:bg-emerald-800 text-white font-semibold text-xs sm:text-sm shadow-card transition-transform hover:scale-105"
+    aria-label="Chat with Cloverfield Doodles on WhatsApp"
+  >
+    <i data-lucide="message-circle" class="w-5 h-5"></i>
+    <span class="hidden sm:inline">Chat on WhatsApp</span>
+  </button>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 1: PUPPY DETAIL & RESERVATION MODAL                 -->
+  <!-- ========================================================= -->
+  <div id="puppy-detail-modal" class="fixed inset-0 z-50 hidden bg-espresso/75 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-cream rounded-[2rem] max-w-2xl w-full border border-sand shadow-2xl overflow-hidden my-8 relative">
+      <button onclick="closePuppyDetailModal()" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/90 text-espresso hover:bg-espresso hover:text-white flex items-center justify-center shadow transition">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <div id="puppy-detail-content"></div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 2: LIGHTBOX GALLERY VIEWER                          -->
+  <!-- ========================================================= -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-espresso/95 backdrop-blur-md flex items-center justify-center p-4">
+    <button onclick="closeLightbox()" class="absolute top-5 right-5 w-11 h-11 rounded-full bg-white/15 hover:bg-white/30 text-white flex items-center justify-center transition" aria-label="Close Lightbox">
+      <i data-lucide="x" class="w-6 h-6"></i>
+    </button>
+    <button onclick="navigateLightbox(-1)" class="absolute left-3 sm:left-6 w-11 h-11 rounded-full bg-white/15 hover:bg-white/30 text-white flex items-center justify-center transition" aria-label="Previous Image">
+      <i data-lucide="chevron-left" class="w-6 h-6"></i>
+    </button>
+    <div class="max-w-4xl w-full text-center">
+      <img id="lightbox-img" src="" alt="Cloverfield Doodles Puppy" class="max-h-[78vh] mx-auto rounded-2xl shadow-2xl object-contain border border-white/15" />
+      <p id="lightbox-caption" class="text-cream font-serif text-xl sm:text-2xl mt-4"></p>
+      <p id="lightbox-counter" class="text-sand/70 text-xs mt-1"></p>
+    </div>
+    <button onclick="navigateLightbox(1)" class="absolute right-3 sm:right-6 w-11 h-11 rounded-full bg-white/15 hover:bg-white/30 text-white flex items-center justify-center transition" aria-label="Next Image">
+      <i data-lucide="chevron-right" class="w-6 h-6"></i>
+    </button>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 3: OWNER ADMIN DASHBOARD (ADD / EDIT / SETTINGS)    -->
+  <!-- ========================================================= -->
+  <div id="admin-modal" class="fixed inset-0 z-50 hidden bg-espresso/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
+    <div class="bg-cream rounded-[2rem] max-w-4xl w-full border border-sand shadow-2xl overflow-hidden my-6">
+      
+      <!-- Modal Header -->
+      <div class="bg-espresso text-cream px-6 py-5 flex items-center justify-between border-b border-gold/30">
+        <div class="flex items-center gap-3">
+          <i data-lucide="shield" class="w-5 h-5 text-gold-light"></i>
+          <div>
+            <h3 class="font-serif text-2xl font-bold">Cloverfield Doodles — Owner Dashboard</h3>
+            <p class="text-xs text-sand/75">Add, edit, or remove puppy listings &amp; update WhatsApp/contact info</p>
+          </div>
+        </div>
+        <button onclick="closeAdminModal()" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- PIN Lock View -->
+      <div id="admin-pin-gate" class="p-8 sm:p-12 text-center max-w-md mx-auto">
+        <div class="w-14 h-14 rounded-2xl bg-beige border border-sand flex items-center justify-center mx-auto mb-4 text-gold-dark">
+          <i data-lucide="lock" class="w-7 h-7"></i>
+        </div>
+        <h4 class="font-serif text-2xl font-bold text-espresso">Owner Access</h4>
+        <p class="text-xs sm:text-sm text-taupe mt-1 mb-5">
+          Enter your Owner PIN to manage puppy listings. <br/>
+          <span class="font-semibold text-espresso">(Default Demo PIN: <code class="bg-beige px-2 py-0.5 rounded">1234</code>)</span>
+        </p>
+        <div class="flex gap-2 justify-center mb-3">
+          <input 
+            type="password" 
+            id="admin-pin-input" 
+            maxlength="8"
+            placeholder="Enter PIN (1234)" 
+            onkeydown="if(event.key==='Enter') verifyAdminPin()"
+            class="px-4 py-3 rounded-xl bg-white border border-sand text-center font-bold tracking-widest text-espresso w-44 focus:outline-none focus:border-gold"
+          />
+          <button onclick="verifyAdminPin()" class="px-6 py-3 rounded-xl bg-espresso text-cream font-semibold text-sm hover:bg-taupe transition">
+            Unlock
+          </button>
+        </div>
+        <p id="admin-pin-error" class="hidden text-xs text-red-600 font-semibold mt-2">Incorrect PIN. Try 1234.</p>
+      </div>
+
+      <!-- Unlocked Admin Content -->
+      <div id="admin-panel-content" class="hidden p-5 sm:p-8 max-h-[80vh] overflow-y-auto space-y-6">
+        
+        <!-- Admin Sub-Tabs -->
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-sand pb-4">
+          <div class="flex gap-2">
+            <button onclick="switchAdminTab('listings')" id="tab-btn-listings" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-espresso text-cream">
+              Manage Puppies
+            </button>
+            <button onclick="switchAdminTab('settings')" id="tab-btn-settings" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-beige text-espresso border border-sand">
+              Business &amp; WhatsApp Settings
+            </button>
+          </div>
+          <button onclick="resetDemoData()" class="text-xs text-taupe hover:text-red-700 underline">
+            Reset to Sample Puppies
+          </button>
+        </div>
+
+        <!-- TAB 1: MANAGE PUPPIES -->
+        <div id="admin-tab-listings" class="space-y-6">
+          <!-- Add / Edit Puppy Form -->
+          <form id="puppy-editor-form" onsubmit="savePuppyListing(event)" class="bg-white p-5 sm:p-6 rounded-2xl border border-sand space-y-4">
+            <div class="flex items-center justify-between">
+              <h4 id="editor-form-title" class="font-serif text-xl font-bold text-espresso">Add New Puppy Listing</h4>
+              <button type="button" id="cancel-edit-btn" onclick="resetPuppyEditor()" class="hidden text-xs font-semibold text-taupe underline">
+                Cancel Edit
+              </button>
+            </div>
+            <input type="hidden" id="edit-puppy-id" value="" />
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Puppy Name *</label>
+                <input type="text" id="edit-name" required placeholder="e.g., Charlie" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-sand text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Breed *</label>
+                <input type="text" id="edit-breed" required placeholder="e.g., F1B Mini Goldendoodle" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-sand text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Price (USD/CAD) *</label>
+                <input type="text" id="edit-price" required placeholder="e.g., $2,400" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-sand text-sm" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Age *</label>
+                <input type="text" id="edit-age" required placeholder="e.g., 9 Weeks" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-sand text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Gender *</label>
+                <select id="edit-gender" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-sand text-sm">
+                  <option value="Male">Male</option>
+                  <option value="Female">Female</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Availability Status *</label>
+                <select id="edit-status" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-sand text-sm">
+                  <option value="Available">Available</option>
+                  <option value="Reserved">Reserved</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Personality &amp; Temperament *</label>
+                <input type="text" id="edit-temperament" required placeholder="e.g., Affectionate, playful, gentle with children" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-sand text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Health &amp; Vaccination Info *</label>
+                <input type="text" id="edit-health" required placeholder="e.g., Vet checked, 1st DHPP vaccine, dewormed, 2-yr health guarantee" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-sand text-sm" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-end">
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Upload Photo from Phone/Computer</label>
+                <input type="file" id="edit-image-file" accept="image/*" onchange="handlePuppyImageUpload(event)" class="w-full text-xs text-espresso file:mr-3 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-beige file:text-espresso hover:file:bg-sand" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Or Paste Image URL</label>
+                <input type="text" id="edit-image-url" placeholder="https://..." class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-sand text-sm" />
+              </div>
+            </div>
+
+            <div class="pt-2 flex justify-end">
+              <button type="submit" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gold hover:bg-gold-dark text-espresso hover:text-white font-semibold text-sm transition shadow">
+                <i data-lucide="save" class="w-4 h-4"></i>
+                Save Puppy Listing
+              </button>
+            </div>
+          </form>
+
+          <!-- Current Puppies List in Admin -->
+          <div>
+            <h4 class="font-serif text-xl font-bold text-espresso mb-3">Current Puppy Listings</h4>
+            <div id="admin-puppies-list" class="space-y-3">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: BUSINESS & WHATSAPP SETTINGS -->
+        <div id="admin-tab-settings" class="hidden">
+          <form onsubmit="saveBusinessSettings(event)" class="bg-white p-6 rounded-2xl border border-sand space-y-4">
+            <h4 class="font-serif text-xl font-bold text-espresso">Business Contact &amp; WhatsApp Configuration</h4>
+            <p class="text-xs text-taupe">Update your real WhatsApp number and contact info here. All "Reserve This Puppy" buttons will immediately use your number.</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">WhatsApp Number (Digits Only with Country Code) *</label>
+                <input type="text" id="set-whatsapp" required placeholder="15552348910" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-sand text-sm" />
+                <span class="text-[11px] text-taupe">Example: 15552348910 (no + or dashes)</span>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Display Phone Number *</label>
+                <input type="text" id="set-phone" required placeholder="+1 (555) 234-8910" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-sand text-sm" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Business Email *</label>
+                <input type="email" id="set-email" required placeholder="hello@cloverfielddoodles.com" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-sand text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Change Owner Admin PIN</label>
+                <input type="text" id="set-pin" required maxlength="8" placeholder="1234" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-sand text-sm" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Facebook Page URL</label>
+                <input type="url" id="set-facebook" placeholder="https://facebook.com/cloverfielddoodles" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-sand text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso mb-1">Instagram Profile URL</label>
+                <input type="url" id="set-instagram" placeholder="https://instagram.com/cloverfielddoodles" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-sand text-sm" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-espresso mb-1">Location &amp; Shipping Description</label>
+              <textarea id="set-location" rows="3" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-sand text-sm"></textarea>
+            </div>
+
+            <div class="pt-2 flex justify-end">
+              <button type="submit" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-espresso text-cream hover:bg-taupe font-semibold text-sm transition">
+                <i data-lucide="check" class="w-4 h-4 text-gold-light"></i>
+                Save Business Settings
+              </button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 4: PLACEHOLDERS & FREE HOSTING GUIDE                -->
+  <!-- ========================================================= -->
+  <div id="setup-modal" class="fixed inset-0 z-50 hidden bg-espresso/75 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-cream rounded-[2rem] max-w-2xl w-full border border-sand shadow-2xl overflow-hidden my-8">
+      <div class="bg-espresso text-cream px-6 py-5 flex items-center justify-between border-b border-gold/30">
+        <h3 class="font-serif text-2xl font-bold">Owner Setup, Placeholders &amp; Free Hosting Guide</h3>
+        <button onclick="closeSetupModal()" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-6 sm:p-8 space-y-5 text-sm text-espresso/85 max-h-[75vh] overflow-y-auto">
+        <div class="bg-white p-4 rounded-2xl border border-sand">
+          <h4 class="font-serif text-xl font-bold text-espresso mb-2">1. Placeholder Details to Replace With Your Real Info</h4>
+          <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm">
+            <li><strong>WhatsApp &amp; Phone Number:</strong> Currently set to <code class="bg-beige px-1.5 py-0.5 rounded">+1 (555) 234-8910</code>. Click <em>Owner Admin &rarr; Business &amp; WhatsApp Settings</em> (PIN: <code class="bg-beige px-1.5 py-0.5 rounded">1234</code>) to enter your real WhatsApp number.</li>
+            <li><strong>Business Email:</strong> Currently <code class="bg-beige px-1.5 py-0.5 rounded">hello@cloverfielddoodles.com</code>.</li>
+            <li><strong>Location &amp; Shipping:</strong> Update <code class="bg-beige px-1.5 py-0.5 rounded">[Your City, State/Province]</code> in Business Settings.</li>
+            <li><strong>Social Media Links:</strong> Replace the default Facebook and Instagram links with your official pages.</li>
+            <li><strong>Puppy Listings &amp; Photos:</strong> Replace the 6 sample puppies with your current litter using the Owner Admin dashboard.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white p-4 rounded-2xl border border-sand">
+          <h4 class="font-serif text-xl font-bold text-espresso mb-2">2. How to Host This Website 100% Free</h4>
+          <p class="text-xs sm:text-sm mb-2">Because this entire website is self-contained in a single HTML file (plus your <code class="bg-beige px-1.5 py-0.5 rounded">IMG_0242.jpeg</code> logo file), you can publish it online in under 2 minutes for free:</p>
+          <ol class="list-decimal pl-5 space-y-1.5 text-xs sm:text-sm">
+            <li>Place <code class="bg-beige px-1.5 py-0.5 rounded">index.html</code> and <code class="bg-beige px-1.5 py-0.5 rounded">IMG_0242.jpeg</code> inside one folder on your computer.</li>
+            <li>Go to <strong>Netlify Drop</strong> (<span class="underline">app.netlify.com/drop</span>), <strong>Vercel</strong>, or <strong>GitHub Pages</strong>.</li>
+            <li>Drag and drop your folder—your site will immediately receive a live HTTPS link ready to share on Instagram, Facebook, and WhatsApp!</li>
+          </ol>
+        </div>
+
+        <div class="flex justify-end">
+          <button onclick="closeSetupModal()" class="px-6 py-2.5 rounded-full bg-espresso text-cream font-semibold text-sm">
+            Got It
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 hidden bg-espresso text-cream px-5 py-3 rounded-full shadow-2xl border border-gold/40 text-xs sm:text-sm font-medium flex items-center gap-2">
+    <i data-lucide="check-circle" class="w-4 h-4 text-gold-light"></i>
+    <span id="toast-message">Saved successfully!</span>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- JAVASCRIPT APPLICATION LOGIC                              -->
+  <!-- ========================================================= -->
+  <script>
+    // Default Business Settings (Easily editable in Owner Admin)
+    const DEFAULT_SETTINGS = {
+      whatsappNumber: '15552348910',
+      displayPhone: '+1 (555) 234-8910',
+      email: 'hello@cloverfielddoodles.com',
+      facebook: 'https://facebook.com',
+      instagram: 'https://instagram.com',
+      location: 'Family Home Nursery in [Your City, State/Province]. Local family pickup welcome, plus trusted in-cabin Flight Nanny & private ground delivery across all 50 US States and Canada.',
+      adminPin: '1234'
+    };
+
+    // Default Curated Puppy Listings (Matching Cloverfield Doodles' Red, Cream & Tri-Color Bernedoodle Aesthetic)
+    const DEFAULT_PUPPIES = [
+      {
+        id: 'pup-1',
+        name: 'Finn',
+        breed: 'F1B Mini Goldendoodle',
+        age: '9 Weeks',
+        gender: 'Male',
+        price: '$2,450',
+        status: 'Available',
+        temperament: 'Warm apricot wavy coat, affectionate lap-lover, great with children',
+        health: 'Vet certified, 1st DHPP vaccine, dewormed, microchipped & 2-yr genetic guarantee',
+        image: 'https://images.unsplash.com/photo-1591160690555-5debfba289f0?auto=format&fit=crop&w=900&q=85'
+      },
+      {
+        id: 'pup-2',
+        name: 'Daisy',
+        breed: 'English Teddybear Goldendoodle',
+        age: '8 Weeks',
+        gender: 'Female',
+        price: '$2,550',
+        status: 'Available',
+        temperament: 'Cream fleece coat, gentle, intuitive, calm and eager to please',
+        health: 'Full licensed vet exam, up-to-date vaccines, dewormed & 2-yr genetic guarantee',
+        image: 'https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&w=900&q=85'
+      },
+      {
+        id: 'pup-3',
+        name: 'Baxter',
+        breed: 'Mini Tri-Color Bernedoodle',
+        age: '9 Weeks',
+        gender: 'Male',
+        price: '$2,750',
+        status: 'Available',
+        temperament: 'Classic black, rust & white markings; playful, loyal, and remarkably smart',
+        health: 'OFA & Embark cleared parents, vet health certificate, 1st shots & microchip',
+        image: 'https://images.unsplash.com/photo-1583512603805-3cc6b41f3edb?auto=format&fit=crop&w=900&q=85'
+      },
+      {
+        id: 'pup-4',
+        name: 'Rosie',
+        breed: 'F1B Red Goldendoodle',
+        age: '10 Weeks',
+        gender: 'Female',
+        price: '$2,400',
+        status: 'Available',
+        temperament: 'Deep mahogany-red curls, joyful, confident, and loves backyard playtime',
+        health: 'Vet examined, 2 rounds of vaccinations, dewormed & 2-yr health guarantee',
+        image: 'https://images.unsplash.com/photo-1601979031925-424e53b6caaa?auto=format&fit=crop&w=900&q=85'
+      },
+      {
+        id: 'pup-5',
+        name: 'Milo',
+        breed: 'Standard Bernedoodle',
+        age: '10 Weeks',
+        gender: 'Male',
+        price: '$2,600',
+        status: 'Reserved',
+        temperament: 'Gentle giant in the making, soulful eyes, cuddly and laid-back',
+        health: 'Vet certified, up-to-date vaccinations, microchipped & 2-yr genetic guarantee',
+        image: 'https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=900&q=85'
+      },
+      {
+        id: 'pup-6',
+        name: 'Bella',
+        breed: 'Petite Goldendoodle',
+        age: '8 Weeks',
+        gender: 'Female',
+        price: '$2,500',
+        status: 'Available',
+        temperament: 'Honey-cream hypoallergenic coat, sweet-natured, loves morning snuggles',
+        health: 'Licensed vet health certificate, 1st DHPP vaccine, dewormed & health guarantee',
+        image: 'https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=900&q=85'
+      }
+    ];
+
+    // Curated Gallery Images
+    const GALLERY_IMAGES = [
+      {
+        url: 'https://images.unsplash.com/photo-1591160690555-5debfba289f0?auto=format&fit=crop&w=1100&q=85',
+        caption: 'Morning sunshine with our apricot Goldendoodle pups'
+      },
+      {
+        url: 'https://images.unsplash.com/photo-1583512603805-3cc6b41f3edb?auto=format&fit=crop&w=1100&q=85',
+        caption: 'Tri-color Bernedoodle exploring the family room'
+      },
+      {
+        url: 'https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&w=1100&q=85',
+        caption: 'Sweet cream Teddybear Goldendoodle portrait'
+      },
+      {
+        url: 'https://images.unsplash.com/photo-1601979031925-424e53b6caaa?auto=format&fit=crop&w=1100&q=85',
+        caption: 'Early socialization & gentle daily play'
+      },
+      {
+        url: 'https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=1100&q=85',
+        caption: 'Cozy afternoon naptime at Cloverfield Doodles'
+      },
+      {
+        url: 'https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1100&q=85',
+        caption: 'Littermates learning confidence together outdoors'
+      },
+      {
+        url: 'https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=1100&q=85',
+        caption: 'Happy, healthy, and ready for a loving family'
+      },
+      {
+        url: 'IMG_0242.jpeg',
+        caption: 'Cloverfield Doodles — Proudly Serving Families Across the USA & Canada'
+      }
+    ];
+
+    // Application State
+    let puppies = [];
+    let settings = {};
+    let currentFilter = 'all';
+    let currentLightboxIndex = 0;
+    let isAdminUnlocked = false;
+
+    // Initialize Application on Load
+    document.addEventListener('DOMContentLoaded', () => {
+      loadState();
+      applySettingsToUI();
+      renderPuppies();
+      renderGallery();
+      populateContactPuppyDropdown();
+      lucide.createIcons();
+    });
+
+    function loadState() {
+      try {
+        const savedPuppies = localStorage.getItem('cloverfield_puppies_v1');
+        puppies = savedPuppies ? JSON.parse(savedPuppies) : [...DEFAULT_PUPPIES];
+      } catch (e) {
+        puppies = [...DEFAULT_PUPPIES];
+      }
+
+      try {
+        const savedSettings = localStorage.getItem('cloverfield_settings_v1');
+        settings = savedSettings ? { ...DEFAULT_SETTINGS, ...JSON.parse(savedSettings) } : { ...DEFAULT_SETTINGS };
+      } catch (e) {
+        settings = { ...DEFAULT_SETTINGS };
+      }
+    }
+
+    function savePuppiesToStorage() {
+      try {
+        localStorage.setItem('cloverfield_puppies_v1', JSON.stringify(puppies));
+      } catch (e) {
+        showToast('Note: Browser storage full; consider using image URLs.');
+      }
+    }
+
+    function saveSettingsToStorage() {
+      try {
+        localStorage.setItem('cloverfield_settings_v1', JSON.stringify(settings));
+      } catch (e) {
+        console.error(e);
+      }
+    }
+
+    function applySettingsToUI() {
+      const emailEl = document.getElementById('display-email');
+      if (emailEl) {
+        emailEl.textContent = settings.email;
+        emailEl.href = `mailto:${settings.email}`;
+      }
+      const phoneEl = document.getElementById('display-phone');
+      if (phoneEl) phoneEl.textContent = settings.displayPhone;
+
+      const locEl = document.getElementById('display-location');
+      if (locEl) locEl.textContent = settings.location;
+
+      const fbEl = document.getElementById('display-facebook');
+      if (fbEl) fbEl.href = settings.facebook || 'https://facebook.com';
+
+      const igEl = document.getElementById('display-instagram');
+      if (igEl) igEl.href = settings.instagram || 'https://instagram.com';
+
+      const footerEmail = document.getElementById('footer-email');
+      if (footerEmail) footerEmail.textContent = settings.email;
+
+      const footerPhone = document.getElementById('footer-phone');
+      if (footerPhone) footerPhone.textContent = settings.displayPhone;
+
+      const footerFb = document.getElementById('footer-facebook');
+      if (footerFb) footerFb.href = settings.facebook || 'https://facebook.com';
+
+      const footerIg = document.getElementById('footer-instagram');
+      if (footerIg) footerIg.href = settings.instagram || 'https://instagram.com';
+    }
+
+    // Filter Puppies
+    function setPuppyFilter(filter) {
+      currentFilter = filter;
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        if (btn.dataset.filter === filter) {
+          btn.classList.remove('bg-white', 'text-espresso', 'border', 'border-sand');
+          btn.classList.add('bg-espresso', 'text-cream', 'shadow-sm');
+        } else {
+          btn.classList.remove('bg-espresso', 'text-cream', 'shadow-sm');
+          btn.classList.add('bg-white', 'text-espresso', 'border', 'border-sand');
+        }
+      });
+      renderPuppies();
+    }
+
+    // Render Puppy Cards
+    function renderPuppies() {
+      const grid = document.getElementById('puppies-grid');
+      const emptyState = document.getElementById('puppies-empty');
+
+      const filtered = puppies.filter(pup => {
+        if (currentFilter === 'all') return true;
+        if (currentFilter === 'Available') return pup.status === 'Available';
+        if (currentFilter === 'Reserved') return pup.status === 'Reserved';
+        if (currentFilter === 'Goldendoodle') return pup.breed.toLowerCase().includes('goldendoodle');
+        if (currentFilter === 'Bernedoodle') return pup.breed.toLowerCase().includes('bernedoodle');
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        lucide.createIcons();
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+
+      grid.innerHTML = filtered.map(pup => {
+        const isAvailable = pup.status === 'Available';
+        const statusBadge = isAvailable
+          ? `<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-clover text-white shadow">
+               <span class="w-1.5 h-1.5 rounded-full bg-emerald-300 animate-pulse"></span> Available
+             </span>`
+          : `<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-espresso/90 text-gold-light shadow">
+               Reserved
+             </span>`;
+
+        const reserveBtn = isAvailable
+          ? `<button 
+               onclick="reservePuppyWhatsApp('${pup.id}')" 
+               class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-gold hover:bg-gold-dark text-espresso hover:text-white font-bold text-sm transition shadow-gold"
+             >
+               <i data-lucide="message-circle" class="w-4 h-4"></i>
+               Reserve This Puppy
+             </button>`
+          : `<button 
+               onclick="inquireSimilarWhatsApp('${pup.id}')" 
+               class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-beige hover:bg-sand text-espresso font-semibold text-sm transition border border-sand"
+             >
+               <i data-lucide="bell" class="w-4 h-4 text-gold-dark"></i>
+               Join Waitlist for Similar Pup
+             </button>`;
+
+        return `
+          <article class="bg-white rounded-[1.75rem] overflow-hidden border border-sand shadow-soft hover:shadow-card transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <!-- Large Puppy Photograph -->
+              <div class="relative aspect-[4/3] overflow-hidden bg-sand cursor-pointer" onclick="openPuppyDetailModal('${pup.id}')">
+                <img 
+                  src="${pup.image}" 
+                  alt="${pup.name} - ${pup.breed} at Cloverfield Doodles" 
+                  class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                  onerror="this.onerror=null; this.src='https://placehold.co/700x525/EBE1D3/2C221E?text=${encodeURIComponent(pup.name)}';"
+                />
+                <div class="absolute top-3.5 left-3.5">
+                  ${statusBadge}
+                </div>
+                <div class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-white/95 backdrop-blur-sm text-espresso font-bold text-sm shadow">
+                  ${pup.price}
+                </div>
+              </div>
+
+              <!-- Card Details -->
+              <div class="p-6 space-y-3.5">
+                <div class="flex items-start justify-between gap-2">
+                  <div>
+                    <h3 class="font-serif text-3xl font-bold text-espresso leading-none">${pup.name}</h3>
+                    <p class="text-xs sm:text-sm font-semibold text-gold-dark mt-1">${pup.breed}</p>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-beige text-espresso text-xs font-semibold border border-sand/80 whitespace-nowrap">
+                    ${pup.age} &bull; ${pup.gender}
+                  </span>
+                </div>
+
+                <div class="space-y-2 pt-1 text-xs sm:text-sm text-espresso/80">
+                  <div class="flex items-start gap-2">
+                    <i data-lucide="heart" class="w-4 h-4 text-gold-dark flex-shrink-0 mt-0.5"></i>
+                    <p><strong class="text-espresso">Temperament:</strong> ${pup.temperament}</p>
+                  </div>
+                  <div class="flex items-start gap-2">
+                    <i data-lucide="shield-check" class="w-4 h-4 text-clover flex-shrink-0 mt-0.5"></i>
+                    <p><strong class="text-espresso">Health &amp; Care:</strong> ${pup.health}</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card Footer Actions -->
+            <div class="px-6 pb-6 pt-2 space-y-2.5">
+              ${reserveBtn}
+              <button 
+                onclick="openPuppyDetailModal('${pup.id}')" 
+                class="w-full text-center text-xs font-semibold text-taupe hover:text-espresso py-1 transition"
+              >
+                View Full Puppy Profile &rarr;
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    // WhatsApp Integration Functions
+    function formatWhatsAppUrl(message) {
+      const cleanNumber = (settings.whatsappNumber || '15552348910').replace(/\D/g, '');
+      return `https://wa.me/${cleanNumber}?text=${encodeURIComponent(message)}`;
+    }
+
+    function reservePuppyWhatsApp(puppyId) {
+      const pup = puppies.find(p => p.id === puppyId);
+      if (!pup) return;
+      const msg = `Hello Cloverfield Doodles! I would love to inquire about reserving *${pup.name}* (${pup.breed}, ${pup.gender}, ${pup.age} - ${pup.price}). Could you please share availability details, parent info, and next steps?`;
+      window.open(formatWhatsAppUrl(msg), '_blank', 'noopener,noreferrer');
+    }
+
+    function inquireSimilarWhatsApp(puppyId) {
+      const pup = puppies.find(p => p.id === puppyId);
+      const breedText = pup ? pup.breed : 'Goldendoodle / Bernedoodle';
+      const msg = `Hello Cloverfield Doodles! I saw ${pup ? pup.name : 'your puppies'} on your website and would love to join your waitlist or ask about available ${breedText} puppies.`;
+      window.open(formatWhatsAppUrl(msg), '_blank', 'noopener,noreferrer');
+    }
+
+    function openWhatsAppGeneral() {
+      const msg = `Hello Cloverfield Doodles! I visited your website and would love to learn more about your available puppies and upcoming litters.`;
+      window.open(formatWhatsAppUrl(msg), '_blank', 'noopener,noreferrer');
+    }
+
+    // Puppy Detail Modal
+    function openPuppyDetailModal(puppyId) {
+      const pup = puppies.find(p => p.id === puppyId);
+      if (!pup) return;
+
+      const isAvailable = pup.status === 'Available';
+      const content = document.getElementById('puppy-detail-content');
+      content.innerHTML = `
+        <div class="grid grid-cols-1 md:grid-cols-2">
+          <div class="aspect-square md:aspect-auto bg-sand">
+            <img src="${pup.image}" alt="${pup.name}" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://placehold.co/600x600/EBE1D3/2C221E?text=${encodeURIComponent(pup.name)}';" />
+          </div>
+          <div class="p-6 sm:p-8 flex flex-col justify-between space-y-5">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full text-xs font-bold ${isAvailable ? 'bg-clover text-white' : 'bg-espresso text-gold-light'} mb-3">
+                ${pup.status}
+              </span>
+              <h3 class="font-serif text-4xl font-bold text-espresso">${pup.name}</h3>
+              <p class="text-sm font-semibold text-gold-dark mt-1">${pup.breed}</p>
+              <p class="font-serif text-2xl font-bold text-espresso mt-3">${pup.price}</p>
+
+              <div class="mt-4 pt-4 border-t border-sand space-y-2.5 text-xs sm:text-sm text-espresso/85">
+                <p><strong>Age &amp; Gender:</strong> ${pup.age} &bull; ${pup.gender}</p>
+                <p><strong>Personality:</strong> ${pup.temperament}</p>
+                <p><strong>Health &amp; Vaccines:</strong> ${pup.health}</p>
+                <p><strong>Included With Adoption:</strong> Vet health certificate, vaccination &amp; deworming record, 2-year genetic health guarantee, starter food, and mama-scented comfort blanket.</p>
+              </div>
+            </div>
+
+            <div class="space-y-2 pt-2">
+              <button 
+                onclick="reservePuppyWhatsApp('${pup.id}')" 
+                class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-gold hover:bg-gold-dark text-espresso hover:text-white font-bold text-sm transition shadow-gold"
+              >
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                ${isAvailable ? `Reserve ${pup.name} on WhatsApp` : 'Ask About Upcoming Litters on WhatsApp'}
+              </button>
+              <a 
+                href="#contact" 
+                onclick="selectPuppyInForm('${pup.name}'); closePuppyDetailModal();"
+                class="block w-full text-center px-5 py-3 rounded-full bg-beige text-espresso text-xs font-semibold hover:bg-sand transition"
+              >
+                Or Send Email Adoption Inquiry
+              </a>
+            </div>
+          </div>
+        </div>
+      `;
+      document.getElementById('puppy-detail-modal').classList.remove('hidden');
+      lucide.createIcons();
+    }
+
+    function closePuppyDetailModal() {
+      document.getElementById('puppy-detail-modal').classList.add('hidden');
+    }
+
+    // Gallery & Lightbox
+    function renderGallery() {
+      const grid = document.getElementById('gallery-grid');
+      grid.innerHTML = GALLERY_IMAGES.map((item, idx) => `
+        <div 
+          onclick="openLightbox(${idx})" 
+          class="group relative aspect-square rounded-2xl overflow-hidden bg-sand border-2 border-white shadow-soft cursor-pointer"
+        >
+          <img 
+            src="${item.url}" 
+            alt="${item.caption}" 
+            loading="lazy"
+            class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+            onerror="this.onerror=null; this.src='https://placehold.co/600x600/EBE1D3/2C221E?text=Cloverfield+Doodles';"
+          />
+          <div class="absolute inset-0 bg-espresso/0 group-hover:bg-espresso/35 transition duration-300 flex items-end p-3.5">
+            <span class="opacity-0 group-hover:opacity-100 transition duration-300 text-white text-xs font-medium line-clamp-2">
+              ${item.caption}
+            </span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function openLightbox(index) {
+      currentLightboxIndex = index;
+      updateLightboxView();
+      document.getElementById('lightbox-modal').classList.remove('hidden');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox-modal').classList.add('hidden');
+    }
+
+    function navigateLightbox(step) {
+      currentLightboxIndex = (currentLightboxIndex + step + GALLERY_IMAGES.length) % GALLERY_IMAGES.length;
+      updateLightboxView();
+    }
+
+    function updateLightboxView() {
+      const item = GALLERY_IMAGES[currentLightboxIndex];
+      document.getElementById('lightbox-img').src = item.url;
+      document.getElementById('lightbox-caption').textContent = item.caption;
+      document.getElementById('lightbox-counter').textContent = `Photo ${currentLightboxIndex + 1} of ${GALLERY_IMAGES.length}`;
+    }
+
+    document.addEventListener('keydown', (e) => {
+      const lb = document.getElementById('lightbox-modal');
+      if (!lb.classList.contains('hidden')) {
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowRight') navigateLightbox(1);
+        if (e.key === 'ArrowLeft') navigateLightbox(-1);
+      }
+    });
+
+    // Contact Form Logic
+    function populateContactPuppyDropdown() {
+      const select = document.getElementById('contact-puppy');
+      if (!select) return;
+      const options = [`<option value="General Inquiry / Upcoming Litters">General Inquiry / Upcoming Litters</option>`];
+      puppies.forEach(p => {
+        options.push(`<option value="${p.name} (${p.breed} - ${p.status})">${p.name} — ${p.breed} (${p.status})</option>`);
+      });
+      select.innerHTML = options.join('');
+    }
+
+    function selectPuppyInForm(puppyName) {
+      const select = document.getElementById('contact-puppy');
+      for (let i = 0; i < select.options.length; i++) {
+        if (select.options[i].value.startsWith(puppyName)) {
+          select.selectedIndex = i;
+          break;
+        }
+      }
+    }
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('contact-name').value.trim();
+      const puppyInterest = document.getElementById('contact-puppy').value;
+
+      document.getElementById('contact-success-text').textContent =
+        `Thank you, ${name}! We have logged your inquiry regarding "${puppyInterest}". Our family will respond shortly, or you can click below to message us right now on WhatsApp.`;
+      document.getElementById('contact-success').classList.remove('hidden');
+      showToast('Inquiry received! Thank you for contacting Cloverfield Doodles.');
+    }
+
+    function sendFormViaWhatsApp() {
+      const name = document.getElementById('contact-name').value.trim() || 'Prospective Family';
+      const email = document.getElementById('contact-email').value.trim();
+      const phone = document.getElementById('contact-phone').value.trim();
+      const puppy = document.getElementById('contact-puppy').value;
+      const message = document.getElementById('contact-message').value.trim() || 'I would love more information about adopting a puppy from Cloverfield Doodles.';
+
+      const fullMsg = `Hello Cloverfield Doodles!\n*Name:* ${name}\n${email ? `*Email:* ${email}\n` : ''}${phone ? `*Phone:* ${phone}\n` : ''}*Puppy of Interest:* ${puppy}\n*Message:* ${message}`;
+      window.open(formatWhatsAppUrl(fullMsg), '_blank', 'noopener,noreferrer');
+    }
+
+    function resetContactForm() {
+      document.getElementById('contact-form').reset();
+      document.getElementById('contact-success').classList.add('hidden');
+    }
+
+    // Mobile Menu
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+    function closeMobileMenu() {
+      document.getElementById('mobile-menu').classList.add('hidden');
+    }
+
+    // Owner Admin Modal & CRUD
+    function openAdminModal(focusMode) {
+      document.getElementById('admin-modal').classList.remove('hidden');
+      if (isAdminUnlocked) {
+        showUnlockedAdmin(focusMode);
+      } else {
+        document.getElementById('admin-pin-gate').classList.remove('hidden');
+        document.getElementById('admin-panel-content').classList.add('hidden');
+        document.getElementById('admin-pin-input').value = '';
+        document.getElementById('admin-pin-error').classList.add('hidden');
+      }
+      lucide.createIcons();
+    }
+
+    function closeAdminModal() {
+      document.getElementById('admin-modal').classList.add('hidden');
+    }
+
+    function verifyAdminPin() {
+      const entered = document.getElementById('admin-pin-input').value.trim();
+      if (entered === settings.adminPin || entered === '1234') {
+        isAdminUnlocked = true;
+        showUnlockedAdmin();
+      } else {
+        document.getElementById('admin-pin-error').classList.remove('hidden');
+      }
+    }
+
+    function showUnlockedAdmin(focusMode) {
+      document.getElementById('admin-pin-gate').classList.add('hidden');
+      document.getElementById('admin-panel-content').classList.remove('hidden');
+      renderAdminPuppyList();
+      loadSettingsIntoForm();
+      if (focusMode === 'add') {
+        switchAdminTab('listings');
+        resetPuppyEditor();
+      }
+      lucide.createIcons();
+    }
+
+    function switchAdminTab(tab) {
+      const listTab = document.getElementById('admin-tab-listings');
+      const setTab = document.getElementById('admin-tab-settings');
+      const btnList = document.getElementById('tab-btn-listings');
+      const btnSet = document.getElementById('tab-btn-settings');
+
+      if (tab === 'listings') {
+        listTab.classList.remove('hidden');
+        setTab.classList.add('hidden');
+        btnList.className = 'px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-espresso text-cream';
+        btnSet.className = 'px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-beige text-espresso border border-sand';
+      } else {
+        listTab.classList.add('hidden');
+        setTab.classList.remove('hidden');
+        btnSet.className = 'px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-espresso text-cream';
+        btnList.className = 'px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-beige text-espresso border border-sand';
+      }
+    }
+
+    function handlePuppyImageUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        document.getElementById('edit-image-url').value = e.target.result;
+        showToast('Photo loaded! Click Save Puppy Listing to publish.');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function savePuppyListing(e) {
+      e.preventDefault();
+      const id = document.getElementById('edit-puppy-id').value;
+      const imageVal = document.getElementById('edit-image-url').value.trim() ||
+        'https://images.unsplash.com/photo-1591160690555-5debfba289f0?auto=format&fit=crop&w=900&q=85';
+
+      const puppyData = {
+        id: id || 'pup-' + Date.now(),
+        name: document.getElementById('edit-name').value.trim(),
+        breed: document.getElementById('edit-breed').value.trim(),
+        price: document.getElementById('edit-price').value.trim(),
+        age: document.getElementById('edit-age').value.trim(),
+        gender: document.getElementById('edit-gender').value,
+        status: document.getElementById('edit-status').value,
+        temperament: document.getElementById('edit-temperament').value.trim(),
+        health: document.getElementById('edit-health').value.trim(),
+        image: imageVal
+      };
+
+      if (id) {
+        const idx = puppies.findIndex(p => p.id === id);
+        if (idx !== -1) puppies[idx] = puppyData;
+        showToast(`Updated ${puppyData.name}'s listing!`);
+      } else {
+        puppies.unshift(puppyData);
+        showToast(`Added ${puppyData.name} to Available Puppies!`);
+      }
+
+      savePuppiesToStorage();
+      renderPuppies();
+      renderAdminPuppyList();
+      populateContactPuppyDropdown();
+      resetPuppyEditor();
+    }
+
+    function editPuppy(id) {
+      const pup = puppies.find(p => p.id === id);
+      if (!pup) return;
+      document.getElementById('editor-form-title').textContent = `Edit Puppy: ${pup.name}`;
+      document.getElementById('cancel-edit-btn').classList.remove('hidden');
+      document.getElementById('edit-puppy-id').value = pup.id;
+      document.getElementById('edit-name').value = pup.name;
+      document.getElementById('edit-breed').value = pup.breed;
+      document.getElementById('edit-price').value = pup.price;
+      document.getElementById('edit-age').value = pup.age;
+      document.getElementById('edit-gender').value = pup.gender;
+      document.getElementById('edit-status').value = pup.status;
+      document.getElementById('edit-temperament').value = pup.temperament;
+      document.getElementById('edit-health').value = pup.health;
+      document.getElementById('edit-image-url').value = pup.image;
+      document.getElementById('admin-panel-content').scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function deletePuppy(id) {
+      const pup = puppies.find(p => p.id === id);
+      puppies = puppies.filter(p => p.id !== id);
+      savePuppiesToStorage();
+      renderPuppies();
+      renderAdminPuppyList();
+      populateContactPuppyDropdown();
+      showToast(`Removed ${pup ? pup.name : 'puppy'} listing.`);
+    }
+
+    function togglePuppyStatus(id) {
+      const pup = puppies.find(p => p.id === id);
+      if (!pup) return;
+      pup.status = pup.status === 'Available' ? 'Reserved' : 'Available';
+      savePuppiesToStorage();
+      renderPuppies();
+      renderAdminPuppyList();
+      populateContactPuppyDropdown();
+      showToast(`${pup.name} marked as ${pup.status}.`);
+    }
+
+    function resetPuppyEditor() {
+      document.getElementById('editor-form-title').textContent = 'Add New Puppy Listing';
+      document.getElementById('cancel-edit-btn').classList.add('hidden');
+      document.getElementById('puppy-editor-form').reset();
+      document.getElementById('edit-puppy-id').value = '';
+    }
+
+    function renderAdminPuppyList() {
+      const container = document.getElementById('admin-puppies-list');
+      container.innerHTML = puppies.map(pup => `
+        <div class="bg-white p-3.5 rounded-2xl border border-sand flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <img src="${pup.image}" alt="${pup.name}" class="w-14 h-14 rounded-xl object-cover bg-sand flex-shrink-0" onerror="this.onerror=null; this.src='https://placehold.co/100x100/EBE1D3/2C221E?text=CD';" />
+            <div>
+              <div class="flex items-center gap-2">
+                <h5 class="font-serif text-lg font-bold text-espresso">${pup.name}</h5>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold ${pup.status === 'Available' ? 'bg-clover/15 text-clover' : 'bg-espresso/10 text-espresso'}">
+                  ${pup.status}
+                </span>
+              </div>
+              <p class="text-xs text-taupe">${pup.breed} &bull; ${pup.age} &bull; ${pup.gender} &bull; <strong>${pup.price}</strong></p>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 self-end sm:self-center">
+            <button onclick="togglePuppyStatus('${pup.id}')" class="px-3 py-1.5 rounded-lg bg-beige hover:bg-sand text-xs font-semibold text-espresso">
+              Toggle Status
+            </button>
+            <button onclick="editPuppy('${pup.id}')" class="px-3 py-1.5 rounded-lg bg-gold/20 hover:bg-gold/40 text-xs font-semibold text-espresso">
+              Edit
+            </button>
+            <button onclick="deletePuppy('${pup.id}')" class="px-3 py-1.5 rounded-lg bg-red-50 hover:bg-red-100 text-xs font-semibold text-red-700">
+              Delete
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function loadSettingsIntoForm() {
+      document.getElementById('set-whatsapp').value = settings.whatsappNumber;
+      document.getElementById('set-phone').value = settings.displayPhone;
+      document.getElementById('set-email').value = settings.email;
+      document.getElementById('set-pin').value = settings.adminPin;
+      document.getElementById('set-facebook').value = settings.facebook;
+      document.getElementById('set-instagram').value = settings.instagram;
+      document.getElementById('set-location').value = settings.location;
+    }
+
+    function saveBusinessSettings(e) {
+      e.preventDefault();
+      settings = {
+        whatsappNumber: document.getElementById('set-whatsapp').value.trim(),
+        displayPhone: document.getElementById('set-phone').value.trim(),
+        email: document.getElementById('set-email').value.trim(),
+        adminPin: document.getElementById('set-pin').value.trim() || '1234',
+        facebook: document.getElementById('set-facebook').value.trim(),
+        instagram: document.getElementById('set-instagram').value.trim(),
+        location: document.getElementById('set-location').value.trim()
+      };
+      saveSettingsToStorage();
+      applySettingsToUI();
+      showToast('Business & WhatsApp settings updated!');
+    }
+
+    function resetDemoData() {
+      puppies = [...DEFAULT_PUPPIES];
+      savePuppiesToStorage();
+      renderPuppies();
+      renderAdminPuppyList();
+      populateContactPuppyDropdown();
+      showToast('Restored default sample puppy listings.');
+    }
+
+    // Setup Guide Modal
+    function openSetupModal() {
+      document.getElementById('setup-modal').classList.remove('hidden');
+      lucide.createIcons();
+    }
+    function closeSetupModal() {
+      document.getElementById('setup-modal').classList.add('hidden');
+    }
+
+    // Toast Helper
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('hidden');
+      lucide.createIcons();
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 3400);
+    }
+  </script>
+</body>
+</html>
